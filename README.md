@@ -1,16 +1,20 @@
-## Hi there 👋
+# 🔥 FireSafetyWiki
 
-<!--
-**FireSafetyWiki/firesafetywiki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Industrial Fire Protection & Process Safety Reference** for chemical plants, refineries, and high-hazard facilities.
 
-Here are some ideas to get you started:
+🌐 **Official Website:** [https://firesafetywiki.com](https://firesafetywiki.com)  
+📍 **Location:** Bharuch, Gujarat, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📚 Core Knowledge Areas
+* **International & Indian Standards:** Practical guides covering **NFPA**, **API**, **OISD**, and **IS (BIS)** codes.
+* **Fire Protection Engineering:** Fire pump sizing, hydraulic calculations, hydrant & sprinkler design, and foam systems.
+* **Passive Fire Protection:** Fireproofing, fire barriers, cable coatings, and structural protection.
+* **Process Safety & Compliance:** HAZOP, LOPA, hazardous area classification, and Indian regulatory updates (PESO, DISH, Factories Act).
+
+---
+
+### 🔗 Connect & Explore
+* 🌍 **Main Portal:** [FireSafetyWiki.com](https://firesafetywiki.com)
+* 👤 **Brand Card:** [about.me/firesafetywiki](https://about.me)
